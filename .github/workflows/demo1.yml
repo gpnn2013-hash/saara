@@ -1,0 +1,19 @@
+name: Hello World Workflow
+
+# Trigger workflow on every push to the main branch
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest  # Use the latest Ubuntu runner
+    steps:
+      # Step 1: Checkout repository (optional if you don't need repo files)
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Step 2: Print Hello World
+      - name: Print message
+        run: echo "Hello World"
